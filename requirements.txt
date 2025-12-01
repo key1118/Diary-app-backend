@@ -1,0 +1,32 @@
+# --- 基本ツール ---
+numpy
+pandas
+scikit-learn
+
+# --- 日本語形態素解析 ---
+mecab-python3
+unidic-lite
+pykakasi
+
+# --- 進捗表示 ---
+tqdm
+
+# --- 可視化（将来的にグラフ出したいとき用） ---
+matplotlib
+
+# --- ノートブック環境を使う場合 ---
+jupyter
+
+# --- LLM ---
+transformers
+torch
+fugashi 
+unidic-lite 
+protobuf
+
+# --- Web Framework ---
+fastapi==0.115.0
+uvicorn==0.30.1
+
+# --- AWS Lambda対応 (必要なら有効化) ---
+mangum==0.17.0
